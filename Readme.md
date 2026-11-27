@@ -38,11 +38,11 @@ The Visitor Pass Management System helps administrators and security staff handl
 
 ```bash
 visitor-pass-management/
-├── client/                 # React frontend
+├── Frontend/                 # React frontend
 │   ├── src/
 │   ├── public/
 │   └── package.json
-├── server/                 # Express backend
+├── Backend/                 # Express backend
 │   ├── controllers/
 │   ├── models/
 │   ├── routes/
